@@ -28,6 +28,7 @@ I'm a Full-Stack Developer at **QDev Technolab Pvt. Ltd.** (Ahmedabad, India). I
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![REST](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-5C2D91?style=flat-square)
 ![WebSocket](https://img.shields.io/badge/WebSocket/STOMP-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
@@ -43,10 +44,12 @@ I'm a Full-Stack Developer at **QDev Technolab Pvt. Ltd.** (Ahmedabad, India). I
 **Data & DevOps**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Jasper](https://img.shields.io/badge/JasperReports-1E73BE?style=flat-square)
 
@@ -58,7 +61,7 @@ I'm a Full-Stack Developer at **QDev Technolab Pvt. Ltd.** (Ahmedabad, India). I
 | **[Jucas Catering Software](https://myjucas.com)** | Enterprise catering management: automated menu cost calculation, crockery allocation by person range, Jasper-based reports | Spring Boot, Hibernate/JPA, Angular 15, MySQL, Jasper |
 | **Farmony: Admin & Super Admin** | Multi-country farm-operations platform: import/export, online sales, equipment, payroll, configurable policies | Spring MVC, ZK-EE, MySQL |
 | **Wings Meetings Tool** | Meeting scheduling, agendas, attendance, email notifications, time-spent analytics | Spring Boot, Angular 15, MySQL |
-| **Blood Management System** | Donor registration, real-time blood inventory, donor-recipient coordination | Java, MySQL |
+| **Blood Management System** | Donor registration, real-time blood inventory, donor-recipient coordination | Java, Spring MVC, Hibernate, MySQL |
 
 > Client projects are proprietary, so source isn't public. See the [portfolio](https://dineshyogi1232.github.io/portfolio/) for case studies.
 
@@ -76,6 +79,10 @@ I'm a Full-Stack Developer at **QDev Technolab Pvt. Ltd.** (Ahmedabad, India). I
 | **Junior Java Developer**, QDev Technolab | Jul 2022 – Oct 2023 |
 | **Java Trainee**, QDev Technolab | Feb 2022 – Jun 2022 |
 
-🎓 MCA (GTU) · BCA (Gujarat University)
+🏆 Employee of the Month nominee (x2) at QDev Technolab, for code quality, problem-solving and client-first delivery
+
+🎓 MCA, Gujarat Technological University (2020–2022) · BCA, Gujarat University (2017–2020)
+
+🗣️ English · Hindi · Gujarati
 
 <p align="center"><i>Thanks for stopping by. If you're hiring or have an interesting problem, let's talk!</i></p>
